@@ -1,0 +1,77 @@
+html{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+body{
+    margin: 0;
+}
+
+
+.barra{
+    background-color: blue;
+    color: white;
+    margin: 0;
+}
+
+h1{
+    font-size: 50px;
+    color: white;
+    margin: 0;
+    padding: 15px 0;
+}
+
+span {
+    color: yellow;
+}
+
+.Opzioni{
+    background-color: lightgray;
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 15px;
+}
+
+a{
+    color: black;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.Content {
+    margin: 0 15px;
+    display: flex;
+    flex-direction: row;
+}
+
+h3{
+    color: blue;
+    margin-left: 15px;
+}
+
+.imgSinistra {
+    width: 100%;
+    max-height: 480px;
+}
+
+.sinistra {
+    width: 67%;
+    
+}
+
+.imgDestra {
+    width: 45%;
+    max-height: 480px;
+}
+
+.destra {
+    width: 30%;
+    margin-left: 2%;
+}
+
+.Box{
+    text-align: justify;
+    border: 3px dotted blue;
+    padding: 5px;
+}
